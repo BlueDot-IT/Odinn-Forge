@@ -6,6 +6,11 @@ The format is based on Keep a Changelog, and releases use Semantic Versioning.
 
 ## [Unreleased]
 
+### Security
+
+- update the Windows lint tooling and Discord WebSocket dependencies to patched
+  versions for GHSA-ghv9-86vm-4v8m, GHSA-w3gc-668g-rf8f, and GHSA-37g9-w4hg-h9qr
+
 ## [1.2.0](https://github.com/BlueDot-IT/Odinn-Forge/compare/v1.1.2...v1.2.0) (2026-09-04)
 
 ### Added
